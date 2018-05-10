@@ -1,0 +1,1 @@
+* [When to use a semicolon in TypeScript?](https://stackoverflow.com/a/41422345/1977778)
