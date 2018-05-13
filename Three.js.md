@@ -1,0 +1,6 @@
+## Camera position
+
+- [How to fit camera to object](https://stackoverflow.com/q/14614252/1977778)
+- [Set the camera so the whole scene shows](https://stackoverflow.com/q/13572258/1977778)
+- [Move camera to fit 3D scene](https://stackoverflow.com/a/2866471/1977778)
+- [Rotate the camera using controls](https://stackoverflow.com/a/18835247/1977778)
