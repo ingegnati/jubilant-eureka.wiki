@@ -7,3 +7,7 @@
 - [Move camera to fit 3D scene](https://stackoverflow.com/a/2866471/1977778)
 - [Rotate the camera using controls](https://stackoverflow.com/a/18835247/1977778)
 - [How to get camera position with respect to origin](https://stackoverflow.com/q/36840742/1977778)
+
+## Manuals
+
+- [Three.js cookbook](https://github.com/josdirksen/threejs-cookbook)
