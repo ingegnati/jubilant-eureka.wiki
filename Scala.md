@@ -10,7 +10,8 @@
 ## Akka HTTP
 
 - [Akka HTTP quickstart][5]
-- [Akka HTTP - Getting started guide][6]
+- [Akka - Getting started guide][6]
+- [Akka HTTP Introduction][7]
 
 
 [1]: https://www.reddit.com/r/scala/comments/5zmihr/best_way_to_learn_cats/
@@ -19,3 +20,4 @@
 [4]: https://tpolecat.github.io/2013/10/12/typeclass.html
 [5]: https://developer.lightbend.com/guides/akka-quickstart-scala/
 [6]: https://doc.akka.io/docs/akka/current/guide/introduction.html?language=scala
+[7]: https://doc.akka.io/docs/akka-http/current/introduction.html
