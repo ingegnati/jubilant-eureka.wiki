@@ -12,6 +12,7 @@
 - [Akka HTTP quickstart][5]
 - [Akka - Getting started guide][6]
 - [Akka HTTP Introduction][7]
+- [Akka/Spark Example](https://blog.knoldus.com/2016/08/03/scala-couchbase-spark-and-akka-http-a-combinatory-tutorial-for-starters/)
 
 
 [1]: https://www.reddit.com/r/scala/comments/5zmihr/best_way_to_learn_cats/
