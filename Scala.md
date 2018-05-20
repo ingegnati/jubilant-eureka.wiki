@@ -1,5 +1,6 @@
 * [Scala for neophytes][3]
 * http://engineering.monsanto.com/2015/09/23/implicits-typeclasses/
+* => https://doc.akka.io/docs/akka-http/current/common/json-support.html
 
 ## Algebra
 * [Typeclasses][4]
