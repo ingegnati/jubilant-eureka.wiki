@@ -1,4 +1,5 @@
 * [Scala for neophytes][3]
+* http://engineering.monsanto.com/2015/09/23/implicits-typeclasses/
 
 ## Algebra
 * [Typeclasses][4]
