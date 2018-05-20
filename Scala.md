@@ -1,6 +1,4 @@
 * [Scala for neophytes][3]
-* http://engineering.monsanto.com/2015/09/23/implicits-typeclasses/
-* => https://doc.akka.io/docs/akka-http/current/common/json-support.html
 
 ## Algebra
 * [Typeclasses][4]
@@ -15,6 +13,13 @@
 - [Akka - Getting started guide][6]
 - [Akka HTTP Introduction][7]
 - [Akka/Spark Example](https://blog.knoldus.com/2016/08/03/scala-couchbase-spark-and-akka-http-a-combinatory-tutorial-for-starters/)
+
+## Slick
+
+- https://sap1ens.com/blog/2015/07/26/scala-slick-3-how-to-start/
+- Spray JSOn and implicits http://engineering.monsanto.com/2015/09/23/implicits-typeclasses/
+- => https://doc.akka.io/docs/akka-http/current/common/json-support.html
+
 
 
 [1]: https://www.reddit.com/r/scala/comments/5zmihr/best_way_to_learn_cats/
