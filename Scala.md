@@ -12,7 +12,8 @@
 - [Akka HTTP quickstart][5]
 - [Akka - Getting started guide][6]
 - [Akka HTTP Introduction][7]
-- [Akka/Spark Example](https://blog.knoldus.com/2016/08/03/scala-couchbase-spark-and-akka-http-a-combinatory-tutorial-for-starters/)
+- [Akka/Spark Example][8]
+- [How to test routes with ScalaTest][9]
 
 ## Slick
 
@@ -29,3 +30,5 @@
 [5]: https://developer.lightbend.com/guides/akka-quickstart-scala/
 [6]: https://doc.akka.io/docs/akka/current/guide/introduction.html?language=scala
 [7]: https://doc.akka.io/docs/akka-http/current/introduction.html
+[8]: https://blog.knoldus.com/2016/08/03/scala-couchbase-spark-and-akka-http-a-combinatory-tutorial-for-starters/
+[9]: https://developer.lightbend.com/guides/akka-http-quickstart-scala/testing-routes.html
