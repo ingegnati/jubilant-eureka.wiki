@@ -1,4 +1,5 @@
 * [Scala for neophytes][3]
+* http://michalostruszka.pl/blog/2015/03/30/scala-case-classes-to-and-from-tuples/
 
 ## Algebra
 * [Typeclasses][4]
